@@ -4,10 +4,10 @@ Longer definition goes here
 
 Sub-topics:
 
-#Sub topic one
+# Sub topic one
 
 Glossary content
 
-#Sub topic two
+# Sub topic two
 
 Glossary content
