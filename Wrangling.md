@@ -18,4 +18,6 @@ Revolutionise healthcare; manage security in an insecure world; design computers
 
 ### Research themes: 
 
-AI, algorithms, applied mathematics, computer systems & architectures, machine learning, mathematical modelling, programming languages, statistical methodologyScientific expertise: Automation, Neural networks, Pattern formation, Data structures, Numerical, Information theory, Numerical analysis, Databases, Information retrieval, Visualisation, Deep learning, Pattern recognition, Supervised, Semi-supervised, Unsupervised, Graph theory, Logics, Probabalistic programming, Software framework development, Visualisation, Bayesian inference, Non-parametric & semi-parametric methods, Time series
+AI, algorithms, applied mathematics, computer systems & architectures, machine learning, mathematical modelling, programming languages, statistical methodology
+
+### Scientific expertise: Automation, Neural networks, Pattern formation, Data structures, Numerical, Information theory, Numerical analysis, Databases, Information retrieval, Visualisation, Deep learning, Pattern recognition, Supervised, Semi-supervised, Unsupervised, Graph theory, Logics, Probabalistic programming, Software framework development, Visualisation, Bayesian inference, Non-parametric & semi-parametric methods, Time series
