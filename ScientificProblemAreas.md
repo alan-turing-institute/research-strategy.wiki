@@ -4,7 +4,7 @@
 * [Democratising data science](DemocratisingDataScience)
 * [Deriving value from increasing data availability](DerivingValueFromIncreasingDataAvailability)
 * [Design and development of data visualisations]( DesignAndDevelopmentOfDataVisualisations)
-* [Finding structure in data]
+* [Finding structure in data](FindingStructureInData)
 * [Data Fusion]
 * [Identity & anonymity]
 * [Incorporating human expertise]
