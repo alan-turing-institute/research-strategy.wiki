@@ -1,6 +1,6 @@
 * [Automating data wrangling](Wrangling)
 * [Building in good behaviour](BuildingInGoodBehaviour)
-* [Causation] 
+* [Causation](Causation) 
 * [Democratising data science]
 * [Deriving value from increasing data availability]
 * [Design and development of data visualisations]
