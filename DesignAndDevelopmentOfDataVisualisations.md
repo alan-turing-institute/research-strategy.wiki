@@ -1,6 +1,6 @@
 # Design and development of data visualisations
 
-##Effectively and efficiently convey information to varying audiences
+## Effectively and efficiently convey information to varying audiences
 
 ### Background
 
