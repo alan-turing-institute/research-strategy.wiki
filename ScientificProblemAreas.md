@@ -1,4 +1,4 @@
-* [Automating Data Wrangling](Wrangling)
+* [Automating data wrangling](Wrangling)
 * [Building in good behaviour](BuildingInGoodBehaviour)
 * [Causation] 
 * [Democratising data science]
