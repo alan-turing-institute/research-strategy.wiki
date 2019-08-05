@@ -1,6 +1,6 @@
-#Deriving value from increasing data availability
+# Deriving value from increasing data availability
 
-##Improving the ways in which we collect and analyse data
+## Improving the ways in which we collect and analyse data
 
 ### Background 
 Before starting any analysis of the data, it is important to identify what questions the data will be able to answer; or conversely to identify what may not be able to be answered - yet this is often not considered at the pre-analysis stage. In addition, for any questions we cannot answer we should ask how we can determine useful data that permits the question to be answered, and what is the minimum amount of data that is needed? That means tackling some of these issues at an earlier point, prior to any data collection process - what is the best way to collect data to obtain maximum information? These points are important not just for newer computational science techniques but also to more traditional methods.
