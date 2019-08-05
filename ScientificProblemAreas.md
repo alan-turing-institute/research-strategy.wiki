@@ -3,7 +3,7 @@
 * [Causation](Causation) 
 * [Democratising data science](DemocratisingDataScience)
 * [Deriving value from increasing data availability](DerivingValueFromIncreasingDataAvailability)
-* [Design and development of data visualisations]
+* [Design and development of data visualisations]( DesignAndDevelopmentOfDataVisualisations)
 * [Finding structure in data]
 * [Data Fusion]
 * [Identity & anonymity]
