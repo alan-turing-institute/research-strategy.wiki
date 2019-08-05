@@ -6,7 +6,7 @@
 * [Design and development of data visualisations]( DesignAndDevelopmentOfDataVisualisations)
 * [Finding structure in data](FindingStructureInData)
 * [Data Fusion](DataFusion)
-* [Identity & anonymity]
+* [Identity & anonymity](Identity&Anonymity)
 * [Incorporating human expertise]
 * [Robustness & verification of systems]
 * [Scalability]
