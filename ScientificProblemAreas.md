@@ -5,7 +5,7 @@
 * [Deriving value from increasing data availability](DerivingValueFromIncreasingDataAvailability)
 * [Design and development of data visualisations]( DesignAndDevelopmentOfDataVisualisations)
 * [Finding structure in data](FindingStructureInData)
-* [Data Fusion]
+* [Data Fusion](DataFusion)
 * [Identity & anonymity]
 * [Incorporating human expertise]
 * [Robustness & verification of systems]
