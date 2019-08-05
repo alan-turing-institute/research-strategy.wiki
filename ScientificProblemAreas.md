@@ -9,5 +9,5 @@
 * [Identity & anonymity](Identity&Anonymity)
 * [Incorporating human expertise](IncorporatingHumanExpertise)
 * [Robustness & verification of systems](Robustness&VerificationOfSystems)
-* [Scalability]
+* [Scalability](Scalability)
 * [Theoretical foundations]
