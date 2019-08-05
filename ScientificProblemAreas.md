@@ -2,7 +2,7 @@
 * [Building in good behaviour](BuildingInGoodBehaviour)
 * [Causation](Causation) 
 * [Democratising data science](DemocratisingDataScience)
-* [Deriving value from increasing data availability]
+* [Deriving value from increasing data availability](DerivingValueFromIncreasingDataAvailability)
 * [Design and development of data visualisations]
 * [Finding structure in data]
 * [Data Fusion]
