@@ -12,4 +12,4 @@ Glossary content
 
 Glossary content
 
-#Stochastic optimisation
+# Stochastic optimisation
