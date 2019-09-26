@@ -8,7 +8,7 @@ Sub-topics:
 
 Glossary content
 
-#Compression
+# Compression
 
 Glossary content
 
