@@ -21,3 +21,5 @@ List of research areas - click into each one to see individual sub-topics
 * [Theoretical mathematics](TheoreticalMathematics):
 
 * [Social data science](SocialDataScience):
+
+* [Statistical methods & theory](StatisticalMethods&Theory):
