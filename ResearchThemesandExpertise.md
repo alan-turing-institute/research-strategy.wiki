@@ -16,3 +16,5 @@ List of research areas - click into each one to see individual sub-topics
 
 * [Privacy & trust](Privacy&Trust):
 
+* [Programming languages](ProgrammingLanguages):
+
