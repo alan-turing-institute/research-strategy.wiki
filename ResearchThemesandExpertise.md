@@ -18,3 +18,5 @@ List of research areas - click into each one to see individual sub-topics
 
 * [Programming languages](ProgrammingLanguages):
 
+* [Theoretical mathematics](TheoreticalMathematics):
+
